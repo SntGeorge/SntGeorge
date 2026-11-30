@@ -1,6 +1,6 @@
 ### Hi, I'm Yuri 👋
 
-**Data Analyst** I build end-to-end analytics: getting data out of APIs and warehouses, cleaning and reconciling it, and turning it into dashboards that people actually use for decisions.
+**Data Analyst**. I build end-to-end analytics: getting data out of APIs and warehouses, cleaning and reconciling it, and turning it into dashboards that people actually use for decisions.
 
 Focus: **marketing & growth analytics**, data quality, BI reporting.
 
@@ -20,11 +20,11 @@ Focus: **marketing & growth analytics**, data quality, BI reporting.
 
 ### 🛠 Stack
 
-**SQL:** BigQuery, PostgreSQL — window functions, CTEs, `UNNEST`, partitioned tables
-**Python:** pandas, requests, google-cloud-bigquery, Streamlit, Plotly
-**BI:** Looker Studio, Power BI, Metabase, Tableau, Excel
-**Marketing data:** GA4, Google Ads, Yandex.Direct, Search Console
-**Analytics:** funnels, cohorts & retention, LTV, ABC/XYZ, anomaly detection, data quality audits
+- **SQL:** BigQuery, PostgreSQL — window functions, CTEs, `UNNEST`, partitioned tables
+- **Python:** pandas, requests, google-cloud-bigquery, Streamlit, Plotly
+- **BI:** Looker Studio, Power BI, Metabase, Tableau, Excel
+- **Marketing data:** GA4, Google Ads, Yandex.Direct, Search Console
+- **Analytics:** funnels, cohorts & retention, LTV, ABC/XYZ, anomaly detection, data quality audits
 
 ---
 
